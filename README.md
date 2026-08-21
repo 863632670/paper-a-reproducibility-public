@@ -133,9 +133,10 @@ If you use this code or data, please cite:
   `PUBLIC_RELEASE_NOTES.md` for why both exist and what changed between
   them.
 
-**⚠️ Known Zenodo-metadata issue, not yet corrected**: the archived
-record's own title ("...: Minor update") and license field (shows CC
-BY 4.0) do not match this repository — the actual license is MIT (see
-`LICENSE` in this repository) and the title should read something like
-"Paper A Code and Data (Public Release)". This is a Zenodo web-UI edit,
-not a file change; fix directly on the Zenodo record's own edit page.
+**Zenodo metadata verified correct, 2026-08-21** (checked live against
+the record page, not just the DOI string): title "Paper A Code and
+Data (Public Release)", license MIT, author "Jiaqi Pan (Independent
+Researcher)", description filled in. An earlier version of this note
+flagged these as wrong (defaulted to CC BY 4.0, a generic auto-title)
+— that was true at the time and has since been fixed on Zenodo's own
+edit page.

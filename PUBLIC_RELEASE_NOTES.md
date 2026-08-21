@@ -144,10 +144,11 @@ rather than read from its already-cached output.
    was needed to trigger Zenodo's GitHub webhook, since the toggle
    wasn't flipped on until after `v1.0-public` was already published —
    concept DOI `10.5281/zenodo.22047164`, version DOI
-   `10.5281/zenodo.22047165`. **Known issue, not yet corrected**: the
-   Zenodo record's own title ("...: Minor update") and license field
-   (shows CC BY 4.0, should be MIT) are wrong — fix directly on
-   Zenodo's edit page, not a file change.
+   `10.5281/zenodo.22047165`. **Metadata verified correct, 2026-08-21**
+   (checked live against the record page): title "Paper A Code and
+   Data (Public Release)", license MIT, author "Jiaqi Pan (Independent
+   Researcher)". Initially wrong (defaulted to CC BY 4.0, a generic
+   auto-title) and has since been fixed on Zenodo's own edit page.
 3. **What the manuscript's Data Availability Statement should cite**:
    still an open decision. The manuscript currently cites the
    version-specific DOI for the internal repository's `v1.0.0` as "the
