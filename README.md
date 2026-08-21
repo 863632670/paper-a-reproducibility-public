@@ -1,15 +1,16 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22032639.svg)](https://doi.org/10.5281/zenodo.22032639)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22047164.svg)](https://doi.org/10.5281/zenodo.22047164)
 
 # Code and data repository for: "Representation Transitions Reveal Predictive Structure in Complex Systems: A Trajectory-Level Reconstruction in a Critical System"
 
 **Author**: Jiaqi Pan (Independent Researcher)
-**This is the public-release-cleaned candidate**, prepared from the
-live `v1.0.1` repository with internal project-numbering jargon
-(paper-number filenames/comments, bare "ISRC" mentions) removed from
-code and documentation — no scientific content, statistic, or figure
-differs; see `PUBLIC_RELEASE_NOTES.md` for the exact diff and
-verification record. Intended to become the next tagged release
-(suggested: `v1.0-public`) once reviewed and pushed.
+**This is the public-release-cleaned repository**
+(`863632670/paper-a-reproducibility-public`), released from the
+internal `863632670/paper-a-reproducibility` repository's `v1.0.1`
+state with internal project-numbering jargon (paper-number
+filenames/comments, bare "ISRC" mentions) removed from code and
+documentation — no scientific content, statistic, or figure differs;
+see `PUBLIC_RELEASE_NOTES.md` for the exact diff and verification
+record. Tagged `v1.0-public` / `v1.01-public`, archived on Zenodo.
 **Associated publication**: submitted to *PLOS Complex Systems*,
 Manuscript Number PCSY-D-26-00116 (status: under editorial review as of
 2026-08-21). Full citation to be updated here once a decision is
@@ -116,10 +117,25 @@ If you use this code or data, please cite:
   is reached).
 - **This repository** (code and data), via its archived DOI:
 
-  > Pan J. (2026). 863632670/paper-a-reproducibility: Paper A
-  > Reproducibility Package. Zenodo. https://doi.org/10.5281/zenodo.22032639
+  > Pan J. (2026). 863632670/paper-a-reproducibility-public. Zenodo.
+  > https://doi.org/10.5281/zenodo.22047164
 
   This is the concept DOI and always resolves to the latest archived
-  version. To cite the exact version used to produce the results
-  reported in the paper specifically, use Version 1.0.0:
-  https://doi.org/10.5281/zenodo.22032640.
+  version. To cite the exact version archived alongside this README,
+  use `v1.01-public`: https://doi.org/10.5281/zenodo.22047165.
+
+- **Companion internal-history repository**: this repository is a
+  jargon-cleaned public release of `863632670/paper-a-reproducibility`
+  (concept DOI `10.5281/zenodo.22032639`, version `v1.0.0` DOI
+  `10.5281/zenodo.22032640`) — the exact code state that produced the
+  paper's reported results, kept as the citation of record for
+  reproducibility purposes even though it predates this cleanup; see
+  `PUBLIC_RELEASE_NOTES.md` for why both exist and what changed between
+  them.
+
+**⚠️ Known Zenodo-metadata issue, not yet corrected**: the archived
+record's own title ("...: Minor update") and license field (shows CC
+BY 4.0) do not match this repository — the actual license is MIT (see
+`LICENSE` in this repository) and the title should read something like
+"Paper A Code and Data (Public Release)". This is a Zenodo web-UI edit,
+not a file change; fix directly on the Zenodo record's own edit page.

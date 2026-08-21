@@ -133,19 +133,26 @@ task and not fixed here — flagged for a separate pass if the 8-fold
 leave-one-scale-out result ever needs to be regenerated from scratch
 rather than read from its already-cached output.
 
-## What is still open
+## Status update, 2026-08-21
 
-1. **This folder has not been pushed anywhere.** It is a local,
-   verified candidate for the next GitHub release.
-2. **Naming the release**: the user's own suggestion is a tag like
-   `v1.0-public`, keeping the existing `v1.0.0`/`v1.0.1` tags in git
-   history untouched (never rewrite released history).
+1. **Pushed and released.** New public repository
+   `863632670/paper-a-reproducibility-public`, tag `v1.0-public`,
+   GitHub Release "Paper A Code and Data Release v1.0" — see
+   `README.md`'s own header for the live link. The internal
+   `863632670/paper-a-reproducibility` repository is untouched.
+2. **Archived on Zenodo.** A trivial follow-up release (`v1.01-public`)
+   was needed to trigger Zenodo's GitHub webhook, since the toggle
+   wasn't flipped on until after `v1.0-public` was already published —
+   concept DOI `10.5281/zenodo.22047164`, version DOI
+   `10.5281/zenodo.22047165`. **Known issue, not yet corrected**: the
+   Zenodo record's own title ("...: Minor update") and license field
+   (shows CC BY 4.0, should be MIT) are wrong — fix directly on
+   Zenodo's edit page, not a file change.
 3. **What the manuscript's Data Availability Statement should cite**:
-   an open decision, not made here. The manuscript currently cites the
-   version-specific DOI for `v1.0.0` as "the exact code state the
-   reported results came from" — that reasoning still holds even
-   though `v1.0.0` contains the jargon this pass removes, since the
-   numeric results are unchanged (verified above). Whether to also
-   update the citation to point at the new public-clean version, or
-   leave `v1.0.0` as the citation of record and let the concept DOI
-   pick up the new version automatically, is the user's call.
+   still an open decision. The manuscript currently cites the
+   version-specific DOI for the internal repository's `v1.0.0` as "the
+   exact code state the reported results came from" — that reasoning
+   still holds even though `v1.0.0` contains the jargon this pass
+   removes, since the numeric results are unchanged (verified above).
+   Whether to also cite this new public-clean repository's DOI
+   alongside it is the user's call.
