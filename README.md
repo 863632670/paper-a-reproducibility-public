@@ -55,6 +55,11 @@ resolve correctly from there.
 ```
 Paper_A_Repository/
 ├── README.md                    (this file)
+├── EXTENSION_MAP.md              start here to reproduce, extend, or
+│                               attack this result -- not a walkthrough,
+│                               a map of what's checkable, what's a
+│                               natural next step, and where this claim
+│                               is most vulnerable
 ├── LICENSE                      (MIT)
 ├── environment/
 │   └── requirements.txt         (numpy, scipy, scikit-learn, matplotlib)
