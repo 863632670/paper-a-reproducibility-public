@@ -40,10 +40,10 @@ the paper's prose alone.
   same trajectory ensemble may or may not show the same
   representation-dependence.
 
-(These three connect directly to the broader representation-accessibility
-question this result feeds into — see the companion framework repository
-this work anchors, linked from `README.md`'s Citation section, for how
-they're currently being approached at a more general level.)
+(These three connect directly to a broader representation-accessibility
+question this specific result feeds into, currently being developed as
+a separate framework, not yet public as of this writing — no link
+exists here to add yet.)
 
 ## Where this result is most vulnerable to attack — try these first
 
