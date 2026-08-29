@@ -129,6 +129,13 @@ If you use this code or data, please cite:
   version. To cite the exact version archived alongside this README,
   use `v1.01-public`: https://doi.org/10.5281/zenodo.22047165.
 
+  A fuller archived version, `v2.0-full`
+  (https://doi.org/10.5281/zenodo.22153244), also exists under this
+  same concept DOI — it adds the manuscript (PDF/LaTeX + Supplementary
+  Material) alongside this repository's own code and data. The concept
+  DOI above already resolves to it. This repository's own code state
+  continues to match `v1.01-public` exactly.
+
 - **Companion internal-history repository**: this repository is a
   jargon-cleaned public release of `863632670/paper-a-reproducibility`
   (concept DOI `10.5281/zenodo.22032639`, version `v1.0.0` DOI
